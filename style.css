@@ -1,0 +1,127 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #e7eaeeff;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+#testimonial-grid-container {
+    padding: 5% 3%;
+}
+
+#testimonial-1{
+    background-color: #7541c8ff;
+    color: #ffffff;
+    position: relative;
+    z-index: 1;
+}
+
+#testimonial-2{
+    background-color: #48556aff;
+    color: #ffffff;
+}
+#testimonial-3{
+    background-color: #ffffffff;
+}
+#testimonial-4{
+    background-color: #19212eff;
+    color: #ffffff;
+}
+#testimonial-5{
+    background-color: #ffffffff;
+}
+
+.grid-item{
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 5px 1px rgba(0,0,0,0.2);
+    font-size: 13px;
+}
+
+.grid-item p{
+    opacity: 70%;
+}
+
+.header .name{
+    opacity: 100%;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    z-index: 3;
+    position: relative;
+}
+
+.header img{
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 1px solid #c4a2f6ff;
+}
+
+.grid-item h4{
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+
+
+#quote{
+   position: absolute;
+   right: 15%;
+   top: 10;
+   opacity: 30%;
+   z-index: 0;
+}
+
+@media (min-width: 576px    ) {
+    #testimonial-grid-container
+    {
+        max-width: 750px;
+        margin: 0 auto;
+    }
+
+    #testimonial-5 {
+        flex-basis: 25%;
+    }
+
+    #left-section{
+        flex-direction: column;
+        flex-basis: 75%;
+    }
+    #testimonial-grid-container,
+    #left-section,
+    #left-top,
+    #left-bottom{
+        display: flex;
+    }
+
+    #left-top,
+    #left-bottom{
+        flex-basis: 50%;
+    }
+
+    #testimonial-1,
+    #testimonial-4{
+        flex-basis: 65%;
+    }
+
+    #testimonial-2,
+    #testimonial-3
+    {
+        flex-basis: 35%;
+    }
+
+    #left-section .grid-item{
+        margin-right: 15px;
+    }
+}
